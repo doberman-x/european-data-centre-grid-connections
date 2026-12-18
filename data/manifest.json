@@ -1,0 +1,57 @@
+{
+  "canonical_base": null,
+  "coverage": {
+    "claim_source_links": 22,
+    "claims": 12,
+    "countries": [
+      "FI",
+      "IE"
+    ],
+    "counts_by_project": {
+      "google-grange-castle": 2,
+      "hyperco-pyhajoki": 4,
+      "magnora-hameenlinna": 2,
+      "nebius-mantsala": 4
+    },
+    "projects": 4,
+    "representative": false,
+    "source_documents": 12
+  },
+  "dataset_id": "dobermanx-european-data-centre-grid-connection-evidence",
+  "edition_date": "2026-12-15",
+  "files": {
+    "claim-to-source.csv": {
+      "bytes": 13238,
+      "sha256": "d62a4380be7b70040776d2b689621bb58339912b4f5d5d59fd6255ec9476fc01"
+    },
+    "claims.csv": {
+      "bytes": 7642,
+      "sha256": "53bef14e13b9f636eab6253df32b902b24e2c40b222f3f171630203b2e5d53a8"
+    },
+    "claims.json": {
+      "bytes": 16712,
+      "sha256": "bd7fb23753749deec2faabd4542e02c947a1f506c4c78cef7ab30cdd5122cd74"
+    },
+    "claims.schema.json": {
+      "bytes": 9786,
+      "sha256": "be0352fc700fa2386159ebf2ba164af736dbd4314dea21c2ab1b143f5d58f211"
+    },
+    "project-registry.json": {
+      "bytes": 613,
+      "sha256": "7ba5dc0babd2299eb80db2647f4bfdf9d565c924a126e7a3e28b8d82535bdad0"
+    },
+    "research-index.json": {
+      "bytes": 793,
+      "sha256": "e868560f079120c1b32ad63715e22374a968c30fc2180c7efe9bdf2df6b53163"
+    },
+    "source-registry.json": {
+      "bytes": 8494,
+      "sha256": "9d9a7f8278cd16a845c01f1d5677e6ea05680598a3c872743782c55c91fed4d1"
+    }
+  },
+  "research_cutoff_date": "2026-12-15",
+  "schema_version": "1.0.0",
+  "status": "local_review_candidate",
+  "title": "European Data Centre Grid Connection Evidence",
+  "version": "0.1.0"
+}

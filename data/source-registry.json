@@ -1,0 +1,182 @@
+[
+  {
+    "document_date": "2026-03-31",
+    "document_label": "Connection and commissioning account for the existing Mäntsälä site",
+    "publisher": "Nivos",
+    "rights_basis": "isolated-fact",
+    "source_asset_reuse": "link_only",
+    "source_id": "S001",
+    "source_notes": "Official network operator report; no source-asset permission found.",
+    "source_open_licence": "not_verified",
+    "source_type": "network_operator",
+    "url": "https://nivos.fi/ajankohtaista/nebiuksen-datakeskus-laajeni-vauhdilla-nivos-vastasi-ketterasti-sahkonsiirron-tarpeisiin/",
+    "verified_on": "2026-12-15"
+  },
+  {
+    "document_date": "2026-03-31",
+    "document_label": "Issuer expansion update on the existing Mäntsälä facility",
+    "publisher": "Nebius Group",
+    "rights_basis": "isolated-fact",
+    "source_asset_reuse": "link_only",
+    "source_id": "S002",
+    "source_notes": "Corroborates prior expansion being completed, not Nivos's precise commissioning month or metric classification.",
+    "source_open_licence": "not_verified",
+    "source_type": "project_operator",
+    "url": "https://nebius.com/newsroom/nebius-to-construct-310-mw-ai-factory-in-finland",
+    "verified_on": "2026-12-15"
+  },
+  {
+    "document_date": "2026-11-23",
+    "document_label": "Second Mäntsälä data centre construction announcement",
+    "publisher": "Jatke",
+    "rights_basis": "isolated-fact",
+    "source_asset_reuse": "link_only",
+    "source_id": "S003",
+    "source_notes": "Only short, independently worded public facts; exclude article copy and photography.",
+    "source_open_licence": "not_verified",
+    "source_type": "civil_contractor",
+    "url": "https://jatke.fi/ajankohtaista/jatke-rakentaa-nebiukselle-datakeskusta-mantsalaan/",
+    "verified_on": "2026-12-15"
+  },
+  {
+    "document_date": "2026-10-02",
+    "document_label": "Second Mäntsälä substation contract public announcement",
+    "policy_urls": [
+      "https://www.caverion.com/terms-of-use/"
+    ],
+    "publisher": "Assemblin Caverion Group",
+    "rights_basis": "restricted-corroboration",
+    "source_asset_reuse": "link_only",
+    "source_id": "S004",
+    "source_notes": "Corroborating pointer only. Do not copy article/PDF; adjacent Caverion website restriction is not the licence of the exact Assemblin URL.",
+    "source_open_licence": "not_verified",
+    "source_type": "electrical_contractor",
+    "url": "https://www.assemblincaverion.com/news-and-media/news/2026/caverion-finland-strengthens-its-position-in-the-data-centre-market-and-will-deliver-a-eur-15-million-substation-for-ai-cloud-company-nebius/",
+    "verified_on": "2026-12-15"
+  },
+  {
+    "document_date": "2026-09-23",
+    "document_label": "Official Google DC3 case record PL06S.320852",
+    "policy_urls": [
+      "https://www.pleanala.ie/en-IE/Re-Use-of-Public-Sector-Information-%28PSI%29",
+      "https://www.pleanala.ie/en-ie/copyright",
+      "https://data.gov.ie/pages/opendatalicence"
+    ],
+    "publisher": "An Coimisiún Pleanála",
+    "rights_basis": "irish-acp-psi",
+    "source_asset_reuse": "link_only",
+    "source_id": "S005",
+    "source_notes": "Date refers to signed decision, not an inferred registry publication date.",
+    "source_open_licence": "conditional_qualifying_agency_owned_PSI_only",
+    "source_type": "planning_authority",
+    "url": "https://www.pleanala.ie/en-ie/case/320852",
+    "verified_on": "2026-12-15"
+  },
+  {
+    "document_date": "2026-09-23",
+    "document_label": "Final Google DC3 planning order, case 320852",
+    "policy_urls": [
+      "https://www.pleanala.ie/en-IE/Re-Use-of-Public-Sector-Information-%28PSI%29",
+      "https://www.pleanala.ie/en-ie/copyright",
+      "https://data.gov.ie/pages/opendatalicence"
+    ],
+    "publisher": "An Coimisiún Pleanála",
+    "rights_basis": "irish-acp-psi",
+    "source_asset_reuse": "link_only",
+    "source_id": "S006",
+    "source_notes": "PDF and third-party material not redistributed.",
+    "source_open_licence": "conditional_qualifying_agency_owned_PSI_only",
+    "source_type": "planning_authority",
+    "url": "https://www.pleanala.ie/anbordpleanala/media/abp/cases/orders/320/d320852.pdf",
+    "verified_on": "2026-12-15"
+  },
+  {
+    "document_date": null,
+    "document_label": "Planning inspector's report about Google Grange Castle, case 320852",
+    "policy_urls": [
+      "https://www.pleanala.ie/en-IE/Re-Use-of-Public-Sector-Information-%28PSI%29",
+      "https://www.pleanala.ie/en-ie/copyright",
+      "https://data.gov.ie/pages/opendatalicence"
+    ],
+    "publisher": "An Coimisiún Pleanála",
+    "rights_basis": "irish-acp-psi",
+    "source_asset_reuse": "link_only",
+    "source_id": "S007",
+    "source_notes": "Report is evidence of what inspector recorded, not independent review of the underlying grid contract.",
+    "source_open_licence": "conditional_qualifying_agency_owned_PSI_only",
+    "source_type": "planning_inspector",
+    "url": "https://www.pleanala.ie/anbordpleanala/media/abp/cases/reports/320/r320852.pdf",
+    "verified_on": "2026-12-15"
+  },
+  {
+    "document_date": "2026-06-17",
+    "document_label": "Official reasoned conclusion, Pyhäjoki EIA LVV-U/53982/2026",
+    "policy_urls": [
+      "https://www.finlex.fi/fi/lainsaadanto/1961/404"
+    ],
+    "publisher": "Finnish Licensing and Supervision Agency",
+    "rights_basis": "finnish-official",
+    "source_asset_reuse": "link_only",
+    "source_id": "S008",
+    "source_notes": "Use agency's official conclusion as evidence. Finnish Copyright Act s9 does not release independently protected embedded works. No PDF, table, or applicant annex copied.",
+    "source_open_licence": "no_blanket_licence_claimed",
+    "source_type": "environmental_authority",
+    "url": "https://www.ymparisto.fi/sites/default/files/documents/Perusteltu%20p%C3%A4%C3%A4telm%C3%A4%20YVA-selostus%20Pyh%C3%A4joen%20datakeskus.pdf",
+    "verified_on": "2026-12-15"
+  },
+  {
+    "document_date": null,
+    "document_label": "Public Hyperco Pyhäjoki EIA case overview",
+    "policy_urls": [
+      "https://www.finlex.fi/fi/lainsaadanto/1961/404"
+    ],
+    "publisher": "Finland environmental administration",
+    "rights_basis": "finnish-official",
+    "source_asset_reuse": "link_only",
+    "source_id": "S009",
+    "source_notes": "Overview repeats scenario descriptions, not an independent extra confirmation of status. No blanket licence assumed.",
+    "source_open_licence": "no_blanket_licence_claimed",
+    "source_type": "environmental_authority",
+    "url": "https://www.ymparisto.fi/fi/osallistu-ja-vaikuta/ymparistovaikutusten-arviointi/pyhajoen-datakeskus-pyhajoki",
+    "verified_on": "2026-12-15"
+  },
+  {
+    "document_date": null,
+    "document_label": "Finnish municipal Q&A on Magnora's MORE district development",
+    "publisher": "City of Hämeenlinna",
+    "rights_basis": "isolated-fact",
+    "source_asset_reuse": "link_only",
+    "source_id": "S010",
+    "source_notes": "Finnish original used; not the site's AI-translated English version.",
+    "source_open_licence": "not_verified",
+    "source_type": "municipality",
+    "url": "https://www.hameenlinna.fi/kehittyva-kaupunki/rakentuva-hameenlinna/kaupunkikehityshankkeet/magnora-data-center-hanke-more-yritysalueella/",
+    "verified_on": "2026-12-15"
+  },
+  {
+    "document_date": "2026-12-08",
+    "document_label": "December follow-up on the MORE district project",
+    "publisher": "City of Hämeenlinna",
+    "rights_basis": "isolated-fact",
+    "source_asset_reuse": "link_only",
+    "source_id": "S011",
+    "source_notes": "Corroborating context; groundworks do not establish full construction or energisation.",
+    "source_open_licence": "not_verified",
+    "source_type": "municipality",
+    "url": "https://www.hameenlinna.fi/en/Latest%20news/latest-news-on-the-more-business-area-data-centre-project/",
+    "verified_on": "2026-12-15"
+  },
+  {
+    "document_date": "2026-12-01",
+    "document_label": "Revised first-phase electricity supply timing for Hämeenlinna",
+    "publisher": "Magnora ASA",
+    "rights_basis": "isolated-fact",
+    "source_asset_reuse": "link_only",
+    "source_id": "S012",
+    "source_notes": "Issuer-stated schedule, conditional; original terms not examined. Host carries issuer disclosure, not a licence for report assets.",
+    "source_open_licence": "not_verified",
+    "source_type": "listed_issuer",
+    "url": "https://kommunikasjon.ntb.no/announcement/19159997?lang=en&publisherId=17847805",
+    "verified_on": "2026-12-15"
+  }
+]

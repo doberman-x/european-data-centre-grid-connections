@@ -1,0 +1,457 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "items": {
+    "additionalProperties": false,
+    "allOf": [
+      {
+        "else": {
+          "properties": {
+            "number_operator": {
+              "enum": [
+                "eq",
+                "up_to",
+                "approx"
+              ]
+            },
+            "unit": {
+              "enum": [
+                "MW",
+                "MVA"
+              ]
+            }
+          }
+        },
+        "if": {
+          "properties": {
+            "value": {
+              "const": null
+            }
+          },
+          "required": [
+            "value"
+          ]
+        },
+        "then": {
+          "properties": {
+            "number_operator": {
+              "const": null
+            },
+            "unit": {
+              "const": null
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "event_precision": {
+              "const": null
+            }
+          },
+          "required": [
+            "event_precision"
+          ]
+        },
+        "then": {
+          "properties": {
+            "event_time": {
+              "const": null
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "event_precision": {
+              "const": "day"
+            }
+          },
+          "required": [
+            "event_precision"
+          ]
+        },
+        "then": {
+          "properties": {
+            "event_time": {
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+              "type": "string"
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "event_precision": {
+              "const": "month"
+            }
+          },
+          "required": [
+            "event_precision"
+          ]
+        },
+        "then": {
+          "properties": {
+            "event_time": {
+              "pattern": "^\\d{4}-(0[1-9]|1[0-2])$",
+              "type": "string"
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "event_precision": {
+              "const": "year"
+            }
+          },
+          "required": [
+            "event_precision"
+          ]
+        },
+        "then": {
+          "properties": {
+            "event_time": {
+              "pattern": "^\\d{4}$",
+              "type": "string"
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "event_precision": {
+              "const": "season"
+            }
+          },
+          "required": [
+            "event_precision"
+          ]
+        },
+        "then": {
+          "properties": {
+            "event_time": {
+              "pattern": "^\\d{4}-(spring|summer|autumn|winter)$",
+              "type": "string"
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "event_precision": {
+              "const": "quarter"
+            }
+          },
+          "required": [
+            "event_precision"
+          ]
+        },
+        "then": {
+          "properties": {
+            "event_time": {
+              "pattern": "^\\d{4}-Q[1-4]$",
+              "type": "string"
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "metric_basis": {
+              "const": "grid_import_apparent_power"
+            }
+          },
+          "required": [
+            "metric_basis"
+          ]
+        },
+        "then": {
+          "properties": {
+            "number_operator": {
+              "const": "up_to"
+            },
+            "scope": {
+              "const": "campus_multiple_facilities"
+            },
+            "unit": {
+              "const": "MVA"
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "metric_basis": {
+              "enum": [
+                "design_it",
+                "design_facility_electrical"
+              ]
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "comparison_group_id": {
+              "type": "string"
+            },
+            "evidence_stage": {
+              "const": "eia_alternative"
+            },
+            "number_operator": {
+              "const": "approx"
+            },
+            "scope": {
+              "const": "eia_scenario"
+            },
+            "unit": {
+              "const": "MW"
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "metric_basis": {
+              "const": "power_supply_target"
+            }
+          },
+          "required": [
+            "metric_basis"
+          ]
+        },
+        "then": {
+          "properties": {
+            "event_precision": {
+              "const": "quarter"
+            },
+            "evidence_stage": {
+              "const": "initial_supply_target_conditional"
+            },
+            "value": {
+              "const": null
+            }
+          }
+        }
+      }
+    ],
+    "properties": {
+      "as_of": {
+        "format": "date",
+        "type": "string"
+      },
+      "caveat_en": {
+        "minLength": 15,
+        "type": "string"
+      },
+      "claim_id": {
+        "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)+$",
+        "type": "string"
+      },
+      "comparison_group_id": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "event_precision": {
+        "enum": [
+          null,
+          "day",
+          "month",
+          "year",
+          "season",
+          "quarter"
+        ]
+      },
+      "event_time": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "evidence_stage": {
+        "enum": [
+          "operating_site_connection_reported",
+          "expansion_part_entered_use_reported",
+          "building_capacity_announced",
+          "groundworks_reported",
+          "planning_permission_conditional",
+          "connection_agreement_reported_by_inspector",
+          "eia_alternative",
+          "building_permit_final_reported",
+          "initial_supply_target_conditional"
+        ],
+        "type": "string"
+      },
+      "metric_basis": {
+        "enum": [
+          "grid_connection_capacity",
+          "milestone",
+          "announced_building_capacity_basis_unknown",
+          "grid_import_apparent_power",
+          "design_it",
+          "design_facility_electrical",
+          "power_supply_target"
+        ],
+        "type": "string"
+      },
+      "number_operator": {
+        "enum": [
+          null,
+          "eq",
+          "up_to",
+          "approx"
+        ]
+      },
+      "phase_id": {
+        "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+        "type": "string"
+      },
+      "project_id": {
+        "enum": [
+          "nebius-mantsala",
+          "google-grange-castle",
+          "hyperco-pyhajoki",
+          "magnora-hameenlinna"
+        ],
+        "type": "string"
+      },
+      "research": {
+        "items": {
+          "additionalProperties": false,
+          "properties": {
+            "id": {
+              "pattern": "^DX-[0-9]{3}[A-Z]?$",
+              "type": "string"
+            },
+            "relationship": {
+              "enum": [
+                "thematic_context_only",
+                "direct_analysis"
+              ]
+            }
+          },
+          "required": [
+            "id",
+            "relationship"
+          ],
+          "type": "object"
+        },
+        "minItems": 1,
+        "type": "array"
+      },
+      "reviewed_on": {
+        "format": "date",
+        "type": "string"
+      },
+      "scope": {
+        "enum": [
+          "existing_site",
+          "existing_expansion_second_half",
+          "second_building",
+          "single_project_phase",
+          "campus_multiple_facilities",
+          "eia_scenario"
+        ],
+        "type": "string"
+      },
+      "sources": {
+        "contains": {
+          "properties": {
+            "role": {
+              "const": "primary"
+            }
+          },
+          "required": [
+            "role"
+          ],
+          "type": "object"
+        },
+        "items": {
+          "additionalProperties": false,
+          "properties": {
+            "locator": {
+              "minLength": 4,
+              "type": "string"
+            },
+            "role": {
+              "enum": [
+                "primary",
+                "supporting"
+              ]
+            },
+            "source_id": {
+              "pattern": "^S[0-9]{3}$",
+              "type": "string"
+            },
+            "supports": {
+              "minLength": 4,
+              "type": "string"
+            }
+          },
+          "required": [
+            "source_id",
+            "role",
+            "locator",
+            "supports"
+          ],
+          "type": "object"
+        },
+        "minItems": 1,
+        "type": "array"
+      },
+      "statement_en": {
+        "minLength": 15,
+        "type": "string"
+      },
+      "unit": {
+        "enum": [
+          null,
+          "MW",
+          "MVA"
+        ]
+      },
+      "value": {
+        "minimum": 0,
+        "type": [
+          "number",
+          "null"
+        ]
+      }
+    },
+    "required": [
+      "claim_id",
+      "project_id",
+      "phase_id",
+      "comparison_group_id",
+      "scope",
+      "metric_basis",
+      "evidence_stage",
+      "number_operator",
+      "value",
+      "unit",
+      "as_of",
+      "event_time",
+      "event_precision",
+      "statement_en",
+      "caveat_en",
+      "sources",
+      "research",
+      "reviewed_on"
+    ],
+    "type": "object"
+  },
+  "maxItems": 12,
+  "minItems": 8,
+  "title": "Grid evidence record",
+  "type": "array"
+}

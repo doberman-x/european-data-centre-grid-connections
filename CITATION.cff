@@ -1,0 +1,11 @@
+cff-version: "1.2.0"
+title: "Open Intelligence"
+message: "Cite the snapshot version, manifest SHA-256, claim ID and primary source locator."
+type: dataset
+authors:
+  - given-names: Edward
+    family-names: Trubin
+version: "0.1.0"
+repository-code: "https://github.com/doberman-x/open-intelligence"
+url: "https://dobermanx.com/"
+abstract: "Illustrative European data centre grid connection evidence with research cutoff 15 December 2026."

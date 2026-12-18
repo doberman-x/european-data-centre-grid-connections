@@ -1,0 +1,35 @@
+[
+  {
+    "id": "nebius-mantsala",
+    "label": "Nebius Mäntsälä",
+    "country": "FI",
+    "aliases": [
+      "Nebius Mantsala"
+    ]
+  },
+  {
+    "id": "google-grange-castle",
+    "label": "Google Grange Castle South",
+    "country": "IE",
+    "aliases": [
+      "Google DC3",
+      "Grange Castle DC3"
+    ]
+  },
+  {
+    "id": "hyperco-pyhajoki",
+    "label": "Hyperco Pyhäjoki",
+    "country": "FI",
+    "aliases": [
+      "Hyperco Pyhajoki"
+    ]
+  },
+  {
+    "id": "magnora-hameenlinna",
+    "label": "Magnora Hämeenlinna",
+    "country": "FI",
+    "aliases": [
+      "Magnora Hameenlinna"
+    ]
+  }
+]

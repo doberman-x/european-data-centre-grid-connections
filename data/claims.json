@@ -1,0 +1,462 @@
+[
+  {
+    "as_of": "2026-03-31",
+    "caveat_en": "A grid connection rating is not metered draw or IT capacity. Excludes the separate 70 MW second building.",
+    "claim_id": "fi-neb-grid-75",
+    "comparison_group_id": null,
+    "event_precision": null,
+    "event_time": null,
+    "evidence_stage": "operating_site_connection_reported",
+    "metric_basis": "grid_connection_capacity",
+    "number_operator": "eq",
+    "phase_id": "existing-expanded",
+    "project_id": "nebius-mantsala",
+    "research": [
+      {
+        "id": "DX-007R",
+        "relationship": "direct_analysis"
+      },
+      {
+        "id": "DX-007B",
+        "relationship": "direct_analysis"
+      }
+    ],
+    "reviewed_on": "2026-12-15",
+    "scope": "existing_site",
+    "sources": [
+      {
+        "locator": "Section Isot sähköliittymät tehostavat alueen sähkönsiirtoa; opening paragraphs",
+        "role": "primary",
+        "source_id": "S001",
+        "supports": "75 MW refers to the electrical connection of the existing expansion"
+      }
+    ],
+    "statement_en": "Nivos reports that the operating Mäntsälä facility secured a 75 MW electricity connection for its expansion.",
+    "unit": "MW",
+    "value": 75
+  },
+  {
+    "as_of": "2026-03-31",
+    "caveat_en": "The date concerns part of the expansion at the existing site, not the separately announced second building. No separate capacity is assigned to this row.",
+    "claim_id": "fi-neb-use-feb",
+    "comparison_group_id": null,
+    "event_precision": "month",
+    "event_time": "2026-02",
+    "evidence_stage": "expansion_part_entered_use_reported",
+    "metric_basis": "milestone",
+    "number_operator": null,
+    "phase_id": "existing-expanded",
+    "project_id": "nebius-mantsala",
+    "research": [
+      {
+        "id": "DX-007R",
+        "relationship": "direct_analysis"
+      },
+      {
+        "id": "DX-007B",
+        "relationship": "direct_analysis"
+      }
+    ],
+    "reviewed_on": "2026-12-15",
+    "scope": "existing_expansion_second_half",
+    "sources": [
+      {
+        "locator": "Article opening; expansion and commissioning sequence",
+        "role": "primary",
+        "source_id": "S001",
+        "supports": "February 2026 entry into use for the latter half"
+      },
+      {
+        "locator": "Body paragraph about the preceding Mäntsälä expansion",
+        "role": "supporting",
+        "source_id": "S002",
+        "supports": "Confirms expansion completion earlier in 2026, not the exact month"
+      }
+    ],
+    "statement_en": "Nivos reports that the second half of the existing site's expansion entered use in February 2026.",
+    "unit": null,
+    "value": null
+  },
+  {
+    "as_of": "2026-11-23",
+    "caveat_en": "The published figure has no defined IT-versus-grid measurement boundary. It is not confirmed grid import or operating capacity.",
+    "claim_id": "fi-neb-building-70",
+    "comparison_group_id": null,
+    "event_precision": null,
+    "event_time": null,
+    "evidence_stage": "building_capacity_announced",
+    "metric_basis": "announced_building_capacity_basis_unknown",
+    "number_operator": "eq",
+    "phase_id": "second-building",
+    "project_id": "nebius-mantsala",
+    "research": [
+      {
+        "id": "DX-007R",
+        "relationship": "direct_analysis"
+      },
+      {
+        "id": "DX-007B",
+        "relationship": "direct_analysis"
+      }
+    ],
+    "reviewed_on": "2026-12-15",
+    "scope": "second_building",
+    "sources": [
+      {
+        "locator": "Article body; paragraph describing the building's scale at completion",
+        "role": "primary",
+        "source_id": "S003",
+        "supports": "70 MW planned building figure"
+      },
+      {
+        "locator": "Opening project description",
+        "role": "supporting",
+        "source_id": "S004",
+        "supports": "Confirms the announced figure; no IT/grid boundary assigned"
+      }
+    ],
+    "statement_en": "Jatke describes Nebius's second Mäntsälä building as 70 MW on completion.",
+    "unit": "MW",
+    "value": 70
+  },
+  {
+    "as_of": "2026-11-23",
+    "caveat_en": "This is a civil-works observation. It is not evidence of electrical completion, an energisation date or measured load.",
+    "claim_id": "fi-neb-groundworks",
+    "comparison_group_id": null,
+    "event_precision": "season",
+    "event_time": "2026-summer",
+    "evidence_stage": "groundworks_reported",
+    "metric_basis": "milestone",
+    "number_operator": null,
+    "phase_id": "second-building",
+    "project_id": "nebius-mantsala",
+    "research": [
+      {
+        "id": "DX-007R",
+        "relationship": "direct_analysis"
+      },
+      {
+        "id": "DX-007B",
+        "relationship": "direct_analysis"
+      }
+    ],
+    "reviewed_on": "2026-12-15",
+    "scope": "second_building",
+    "sources": [
+      {
+        "locator": "Article body; paragraph about the start of work",
+        "role": "primary",
+        "source_id": "S003",
+        "supports": "Summer 2026 groundworks; only seasonal precision reported"
+      }
+    ],
+    "statement_en": "Jatke reports that groundworks for the second Mäntsälä building began in summer 2026.",
+    "unit": null,
+    "value": null
+  },
+  {
+    "as_of": "2026-09-23",
+    "caveat_en": "The permission does not establish a DC3-specific grid allocation, compliance with pre-operation conditions, or energisation.",
+    "claim_id": "ie-goo-dc3-permit",
+    "comparison_group_id": null,
+    "event_precision": "day",
+    "event_time": "2026-09-23",
+    "evidence_stage": "planning_permission_conditional",
+    "metric_basis": "milestone",
+    "number_operator": null,
+    "phase_id": "dc3",
+    "project_id": "google-grange-castle",
+    "research": [
+      {
+        "id": "DX-004",
+        "relationship": "direct_analysis"
+      }
+    ],
+    "reviewed_on": "2026-12-15",
+    "scope": "single_project_phase",
+    "sources": [
+      {
+        "locator": "Decision and history fields; date signed",
+        "role": "primary",
+        "source_id": "S005",
+        "supports": "Conditional grant and date"
+      },
+      {
+        "locator": "Order and conditions; especially Condition 5, printed pp. 11–12",
+        "role": "supporting",
+        "source_id": "S006",
+        "supports": "Conditional nature of the permission and pre-operation evidentiary requirement"
+      }
+    ],
+    "statement_en": "An Coimisiún Pleanála granted conditional planning permission for DC3 on 23 September 2026.",
+    "unit": null,
+    "value": null
+  },
+  {
+    "as_of": "2026-09-23",
+    "caveat_en": "Campus-level limit as reported by the inspector, not a DC3 allocation. The underlying agreement was not examined; do not convert MVA to MW without a verified basis.",
+    "claim_id": "ie-goo-campus-130",
+    "comparison_group_id": null,
+    "event_precision": "year",
+    "event_time": "2021",
+    "evidence_stage": "connection_agreement_reported_by_inspector",
+    "metric_basis": "grid_import_apparent_power",
+    "number_operator": "up_to",
+    "phase_id": "existing-and-proposed-campus",
+    "project_id": "google-grange-castle",
+    "research": [
+      {
+        "id": "DX-004",
+        "relationship": "direct_analysis"
+      }
+    ],
+    "reviewed_on": "2026-12-15",
+    "scope": "campus_multiple_facilities",
+    "sources": [
+      {
+        "locator": "Printed pp. 52, 58–59 and 155; §§7.4.12 and 7.5.7",
+        "role": "primary",
+        "source_id": "S007",
+        "supports": "2021 agreement, stated import ceiling and campus scope"
+      },
+      {
+        "locator": "Printed p. 3; infrastructure context",
+        "role": "supporting",
+        "source_id": "S006",
+        "supports": "Existing connection and flexible-demand agreement, not independent evidence of the 130 MVA figure"
+      }
+    ],
+    "statement_en": "The planning inspector recorded a 2021 EirGrid connection agreement covering import of up to 130 MVA for Google’s existing and proposed data centres.",
+    "unit": "MVA",
+    "value": 130
+  },
+  {
+    "as_of": "2026-06-17",
+    "caveat_en": "VE1 is an alternative, not a phase to add to the other option. This is not an import agreement, energised capacity or metered demand. IT and facility electrical power are different boundaries within the same option and must not be added.",
+    "claim_id": "fi-hyp-ve1-it",
+    "comparison_group_id": "hyperco-pyhajoki-eia-alternatives",
+    "event_precision": null,
+    "event_time": null,
+    "evidence_stage": "eia_alternative",
+    "metric_basis": "design_it",
+    "number_operator": "approx",
+    "phase_id": "eia-ve1",
+    "project_id": "hyperco-pyhajoki",
+    "research": [
+      {
+        "id": "DX-015",
+        "relationship": "thematic_context_only"
+      }
+    ],
+    "reviewed_on": "2026-12-15",
+    "scope": "eia_scenario",
+    "sources": [
+      {
+        "locator": "Printed page 2; Hankkeen vaihtoehdot → Toiminnallinen vaihe → VE1",
+        "role": "primary",
+        "source_id": "S008",
+        "supports": "Documented scenario, approximate power and stated boundary"
+      },
+      {
+        "locator": "Hankkeen vaihtoehdot → Toiminnallinen vaihe → VE1",
+        "role": "supporting",
+        "source_id": "S009",
+        "supports": "Repeats the same EIA option; not an independent extra data point"
+      }
+    ],
+    "statement_en": "The Finnish authority’s EIA conclusion describes VE1 with about 284 MW of IT design capacity.",
+    "unit": "MW",
+    "value": 284
+  },
+  {
+    "as_of": "2026-06-17",
+    "caveat_en": "VE1 is an alternative, not a phase to add to the other option. This is not an import agreement, energised capacity or metered demand. IT and facility electrical power are different boundaries within the same option and must not be added.",
+    "claim_id": "fi-hyp-ve1-total",
+    "comparison_group_id": "hyperco-pyhajoki-eia-alternatives",
+    "event_precision": null,
+    "event_time": null,
+    "evidence_stage": "eia_alternative",
+    "metric_basis": "design_facility_electrical",
+    "number_operator": "approx",
+    "phase_id": "eia-ve1",
+    "project_id": "hyperco-pyhajoki",
+    "research": [
+      {
+        "id": "DX-015",
+        "relationship": "thematic_context_only"
+      }
+    ],
+    "reviewed_on": "2026-12-15",
+    "scope": "eia_scenario",
+    "sources": [
+      {
+        "locator": "Printed page 2; Hankkeen vaihtoehdot → Toiminnallinen vaihe → VE1",
+        "role": "primary",
+        "source_id": "S008",
+        "supports": "Documented scenario, approximate power and stated boundary"
+      },
+      {
+        "locator": "Hankkeen vaihtoehdot → Toiminnallinen vaihe → VE1",
+        "role": "supporting",
+        "source_id": "S009",
+        "supports": "Repeats the same EIA option; not an independent extra data point"
+      }
+    ],
+    "statement_en": "The Finnish authority’s EIA conclusion describes VE1 with about 369 MW of total facility electrical power in the design.",
+    "unit": "MW",
+    "value": 369
+  },
+  {
+    "as_of": "2026-06-17",
+    "caveat_en": "VE2 is an alternative, not a phase to add to the other option. This is not an import agreement, energised capacity or metered demand. IT and facility electrical power are different boundaries within the same option and must not be added.",
+    "claim_id": "fi-hyp-ve2-it",
+    "comparison_group_id": "hyperco-pyhajoki-eia-alternatives",
+    "event_precision": null,
+    "event_time": null,
+    "evidence_stage": "eia_alternative",
+    "metric_basis": "design_it",
+    "number_operator": "approx",
+    "phase_id": "eia-ve2",
+    "project_id": "hyperco-pyhajoki",
+    "research": [
+      {
+        "id": "DX-015",
+        "relationship": "thematic_context_only"
+      }
+    ],
+    "reviewed_on": "2026-12-15",
+    "scope": "eia_scenario",
+    "sources": [
+      {
+        "locator": "Printed page 2; Hankkeen vaihtoehdot → Toiminnallinen vaihe → VE2",
+        "role": "primary",
+        "source_id": "S008",
+        "supports": "Documented scenario, approximate power and stated boundary"
+      },
+      {
+        "locator": "Hankkeen vaihtoehdot → Toiminnallinen vaihe → VE2",
+        "role": "supporting",
+        "source_id": "S009",
+        "supports": "Repeats the same EIA option; not an independent extra data point"
+      }
+    ],
+    "statement_en": "The Finnish authority’s EIA conclusion describes VE2 with about 680 MW of IT design capacity.",
+    "unit": "MW",
+    "value": 680
+  },
+  {
+    "as_of": "2026-06-17",
+    "caveat_en": "VE2 is an alternative, not a phase to add to the other option. This is not an import agreement, energised capacity or metered demand. IT and facility electrical power are different boundaries within the same option and must not be added.",
+    "claim_id": "fi-hyp-ve2-total",
+    "comparison_group_id": "hyperco-pyhajoki-eia-alternatives",
+    "event_precision": null,
+    "event_time": null,
+    "evidence_stage": "eia_alternative",
+    "metric_basis": "design_facility_electrical",
+    "number_operator": "approx",
+    "phase_id": "eia-ve2",
+    "project_id": "hyperco-pyhajoki",
+    "research": [
+      {
+        "id": "DX-015",
+        "relationship": "thematic_context_only"
+      }
+    ],
+    "reviewed_on": "2026-12-15",
+    "scope": "eia_scenario",
+    "sources": [
+      {
+        "locator": "Printed page 2; Hankkeen vaihtoehdot → Toiminnallinen vaihe → VE2",
+        "role": "primary",
+        "source_id": "S008",
+        "supports": "Documented scenario, approximate power and stated boundary"
+      },
+      {
+        "locator": "Hankkeen vaihtoehdot → Toiminnallinen vaihe → VE2",
+        "role": "supporting",
+        "source_id": "S009",
+        "supports": "Repeats the same EIA option; not an independent extra data point"
+      }
+    ],
+    "statement_en": "The Finnish authority’s EIA conclusion describes VE2 with about 884 MW of total facility electrical power in the design.",
+    "unit": "MW",
+    "value": 884
+  },
+  {
+    "as_of": "2026-12-15",
+    "caveat_en": "A building permit does not establish commercial operation, the grid agreement's electrical terms or the date power is supplied.",
+    "claim_id": "fi-mag-permit-jun",
+    "comparison_group_id": null,
+    "event_precision": "day",
+    "event_time": "2026-06-02",
+    "evidence_stage": "building_permit_final_reported",
+    "metric_basis": "milestone",
+    "number_operator": null,
+    "phase_id": "first-construction-phase",
+    "project_id": "magnora-hameenlinna",
+    "research": [
+      {
+        "id": "DX-015",
+        "relationship": "thematic_context_only"
+      }
+    ],
+    "reviewed_on": "2026-12-15",
+    "scope": "single_project_phase",
+    "sources": [
+      {
+        "locator": "Finnish municipal Q&A: Onko hankkeella jo rakennuslupa?",
+        "role": "primary",
+        "source_id": "S010",
+        "supports": "First-stage building permit and date it became final"
+      },
+      {
+        "locator": "Update body; site preparation and permits context",
+        "role": "supporting",
+        "source_id": "S011",
+        "supports": "Corroborates municipal project context, not the precise date unless present in the cited item"
+      }
+    ],
+    "statement_en": "The City of Hämeenlinna says the building permit for the initial construction phase became final on 2 June 2026.",
+    "unit": null,
+    "value": null
+  },
+  {
+    "as_of": "2026-12-01",
+    "caveat_en": "Issuer-stated future target, not a completed milestone, binding date independently verified from contract, or the energisation of the full campus. No MW figure is attributed.",
+    "claim_id": "fi-mag-power-target",
+    "comparison_group_id": null,
+    "event_precision": "quarter",
+    "event_time": "2028-Q1",
+    "evidence_stage": "initial_supply_target_conditional",
+    "metric_basis": "power_supply_target",
+    "number_operator": null,
+    "phase_id": "initial-power-stage",
+    "project_id": "magnora-hameenlinna",
+    "research": [
+      {
+        "id": "DX-015",
+        "relationship": "thematic_context_only"
+      }
+    ],
+    "reviewed_on": "2026-12-15",
+    "scope": "single_project_phase",
+    "sources": [
+      {
+        "locator": "Release body, opening paragraphs and conditional timing statement",
+        "role": "primary",
+        "source_id": "S012",
+        "supports": "Revised first-phase date and outstanding conditions"
+      },
+      {
+        "locator": "Finnish municipal Q&A: Mikä on hankkeen nykytilanne?",
+        "role": "supporting",
+        "source_id": "S010",
+        "supports": "Agreement context reported by municipality; not the source of the revised quarter"
+      }
+    ],
+    "statement_en": "Magnora reported that electricity supply for the initial Hämeenlinna phase was scheduled for Q1 2028, subject to conditions.",
+    "unit": null,
+    "value": null
+  }
+]
