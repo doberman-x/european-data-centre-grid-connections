@@ -4,7 +4,7 @@
 
 This frozen snapshot contains 12 dated observations across four projects in Finland and Ireland, with a research cutoff of 15 December 2026. Compare like-for-like quantities and evidence stages, distinguish MW from MVA, and cite the source and document locator behind each claim. It is an illustrative research dataset, not a representative register or a source of live connection capacity.
 
-![European Data Centre Grid Connections, Open Intelligence by DOBERMAN X](https://opengraph.githubassets.com/1/doberman-x/european-data-centre-grid-connections)
+![European Data Centre Grid Connections, Open Intelligence by DOBERMAN X](https://repository-images.githubusercontent.com/1502844981/eddf19f6-0585-4c6e-9a0a-b53eac42f2dc)
 
 [Download the verified v0.1.0 release](https://github.com/doberman-x/european-data-centre-grid-connections/releases/tag/v0.1.0) · [Data Centre Cost Calculators](https://github.com/doberman-x/data-centre-cost-calculators)
 
