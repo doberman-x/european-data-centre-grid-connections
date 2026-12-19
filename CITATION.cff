@@ -1,11 +1,17 @@
 cff-version: "1.2.0"
-title: "Open Intelligence"
+title: "European Data Centre Grid Connections — Open Intelligence"
 message: "Cite the snapshot version, manifest SHA-256, claim ID and primary source locator."
 type: dataset
 authors:
   - given-names: Edward
     family-names: Trubin
 version: "0.1.0"
-repository-code: "https://github.com/doberman-x/open-intelligence"
+repository-code: "https://github.com/doberman-x/european-data-centre-grid-connections"
 url: "https://dobermanx.com/"
-abstract: "Illustrative European data centre grid connection evidence with research cutoff 15 December 2026."
+abstract: "Frozen, source-linked grid connection evidence for selected data centre projects in Finland and Ireland; research cutoff 15 December 2026."
+keywords:
+  - data centres
+  - grid connections
+  - electricity infrastructure
+  - Finland
+  - Ireland

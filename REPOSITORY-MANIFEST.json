@@ -5,8 +5,8 @@
       "sha256": "e7ebc18134f0f592fc6342b54561586ab94d322a654aa0a59674dd081da9ae32"
     },
     "CITATION.cff": {
-      "bytes": 437,
-      "sha256": "baf0bd1df4832137017900ec5703537d2a3a62b5f0f99fc5dbf3254b499668ff"
+      "bytes": 643,
+      "sha256": "c18ca35d0847e287e19e6d6b97b81b90d03cb03d09420a8c23cf7d81e3329bf4"
     },
     "DATA-DICTIONARY.md": {
       "bytes": 1317,
@@ -25,8 +25,8 @@
       "sha256": "220b0ba593295c315811f9dbd8e51bf9784a16725c56fd9a590d3296dd311900"
     },
     "README.md": {
-      "bytes": 1898,
-      "sha256": "09d2a63fd1675a6a3dfa88113e849b70cc57fba42f11546f809b395d9e6ce307"
+      "bytes": 2702,
+      "sha256": "a9d13a3b953238b7a52c1b71420b95304a6455a584bd88cfa5772f50a062c1be"
     },
     "RIGHTS-INVENTORY.md": {
       "bytes": 2792,
@@ -101,8 +101,8 @@
       "sha256": "7618b24d7367c606f8b907b98c47c3c6d012362669a1834c9dbf41cd5bfcaba9"
     },
     "skill/SKILL.md": {
-      "bytes": 569,
-      "sha256": "d03143ec2a4879750389f2283f9672260b0a491a30d0baffbf0912ccf4490300"
+      "bytes": 952,
+      "sha256": "82c8b7172c10be887c1daabc4bb925327f13833062919897440fe008833897d7"
     },
     "tests/test_candidate.py": {
       "bytes": 2037,

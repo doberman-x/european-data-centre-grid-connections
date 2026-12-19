@@ -1,8 +1,12 @@
-# Open Intelligence
+# European Data Centre Grid Connections
 
-European Data Centre Grid Connection Evidence, version 0.1.0. Published by DOBERMAN X.
+**Open Intelligence** is a DOBERMAN X initiative for tracing European data centre grid connection evidence back to primary records.
 
-This illustrative frozen snapshot covers 12 dated observations across four projects in Finland and Ireland, with a research cutoff of 15 December 2026. Each observation carries a defined measurement scope, evidence stage, caveat and original source locator.
+This frozen snapshot contains 12 dated observations across four projects in Finland and Ireland, with a research cutoff of 15 December 2026. Compare like-for-like quantities and evidence stages, distinguish MW from MVA, and cite the source and document locator behind each claim. It is an illustrative research dataset, not a representative register or a source of live connection capacity.
+
+![European Data Centre Grid Connections, Open Intelligence by DOBERMAN X](https://opengraph.githubassets.com/1/doberman-x/european-data-centre-grid-connections)
+
+[Download the verified v0.1.0 release](https://github.com/doberman-x/european-data-centre-grid-connections/releases/tag/v0.1.0) · [Data Centre Cost Calculators](https://github.com/doberman-x/data-centre-cost-calculators)
 
 - [Claims JSON](data/claims.json) and [CSV](data/claims.csv), [evidence mapping](data/claim-to-source.csv) and [source registry](data/source-registry.json)
 - [Methodology](METHODOLOGY.md), [data dictionary](DATA-DICTIONARY.md), [schema](data/claims.schema.json) and [research references](research-library-links.json)
@@ -10,7 +14,12 @@ This illustrative frozen snapshot covers 12 dated observations across four proje
 
 ## Offline CLI
 
-Python 3.9+ standard library. Run from the repository root.
+Python 3.9+ standard library. Clone the current repository or open the pinned release archive, then run from the project root.
+
+```sh
+git clone https://github.com/doberman-x/european-data-centre-grid-connections.git
+cd european-data-centre-grid-connections
+```
 
 ```sh
 python3 -B scripts/grid.py validate
@@ -24,7 +33,7 @@ python3 -B scripts/manifest.py --check
 
 The [optional Skill instructions](skill/SKILL.md) are experimental and may be used manually with the offline CLI. The CLI is the supported interface; native client use is optional and experimental.
 
-For citation, retain version, manifest SHA-256, claim ID, primary source and locator. The frozen data manifest retains local_review_candidate status and a null public canonical base; CLI citations are marked test:true and emit a null version URL. Cite the source URL recorded in the source registry. Repository: https://github.com/doberman-x/open-intelligence
+For citation, retain version, manifest SHA-256, claim ID, primary source and locator. The frozen data manifest retains local_review_candidate status and a null public canonical base; CLI citations are marked test:true and emit a null version URL. Cite the source URL recorded in the source registry. Repository: https://github.com/doberman-x/european-data-centre-grid-connections
 
 Publisher website: https://dobermanx.com/
 
